@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tech Auto Concept — Événementiel Automobile & Référent Technique PSA Certifié</title>
+  <meta name="description" content="Tech Auto Concept — Intervention technique et transport confidentiel sur événements automobiles internationaux, vente de véhicules Premium et expertise Référent Technique PSA.">
+  <meta name="keywords" content="événementiel automobile, transport véhicules premium, Référent Technique PSA">
+  <style>
+    :root {
+      --accent: #0a58ca;
+      --dark: #0b1220;
+      --muted: #6b7280;
+      --bg: #f7f8fb;
+    }
+
+    * { box-sizing: border-box; margin:0; padding:0; }
+    body { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; line-height: 1.5; color: var(--dark); background: var(--bg); }
+    a { text-decoration: none; color: inherit; }
+    h1,h2,h3 { margin-bottom: 12px; }
+
+    .container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 12px 0; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .logo { width: 60px; height: 60px; background: var(--dark); color: #fff; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 18px; }
+    nav a { margin-left: 16px; font-weight: 600; color: var(--dark); transition: color 0.3s; }
+    nav a:hover { color: var(--accent); }
+
+    .hero { display: grid; grid-template-columns: 1fr 400px; gap: 24px; align-items: center; margin: 20px 0; padding: 28px; background: #fff; border-radius: 12px; box-shadow: 0 6px 18px rgba(11,18,32,0.06); transition: transform 0.3s; }
+    .hero:hover { transform: translateY(-3px); }
+    .eyebrow { display: inline-block; padding: 6px 12px; border-radius: 999px; background: linear-gradient(90deg,#e6f0ff,#f2f9ff); color: var(--accent); font-weight: 700; margin-bottom: 12px; font-size: 14px; }
+    h1 { font-size: 42px; line-height: 1.2; }
+    p.lead { color: var(--muted); margin: 12px 0; font-size: 18px; }
+
+    .cta { display: flex; gap: 12px; margin-top: 16px; flex-wrap: wrap; }
+    .btn { padding: 12px 20px; border-radius: 8px; font-weight: 700; border: none; cursor: pointer; transition: all 0.3s; }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(10,88,202,0.4); }
+    .btn-ghost { background: transparent; border: 2px solid #e6eefc; color: var(--dark); }
+    .btn-ghost:hover { background: #e6f0ff; }
+
+    .card { background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 6px 18px rgba(11,18,32,0.04); transition: transform 0.3s; }
+    .card:hover { transform: translateY(-2px); }
+
+    .section { margin: 28px 0; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; }
+    ul { margin-left: 18px; margin-top: 8px; }
+
+    footer { margin-top: 28px; padding: 18px 0; color: var(--muted); font-size: 13px; text-align: center; }
+
+    .contact { display: flex; flex-direction: column; gap: 12px; }
+    .contact input, .contact textarea { padding: 10px; border-radius: 8px; border: 1px solid #e6eefc; }
+
+    #scrollTopBtn { position: fixed; bottom: 20px; right: 20px; padding: 10px 14px; background: var(--accent); color: #fff; border: none; border-radius: 50%; cursor: pointer; display: none; font-size: 18px; z-index: 1000; }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; }
+      .grid-3 { grid-template-columns: 1fr; }
+      nav { width: 100%; margin-top: 12px; }
+      nav a { margin-left: 12px; }
+      h1 { font-size: 32px; }
+      p.lead { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">TAC</div>
+        <div>
+          <div style="font-weight:800">Tech Auto Concept</div>
+          <div style="font-size:13px;color:var(--muted)">Événementiel automobile • Référent technique PSA • Transport premium</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#transport">Transport</a>
+        <a href="#vente">Vente</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <span class="eyebrow">Événementiel & Support Technique</span>
+        <h1>Présence technique experte & interventions lors d’événements automobiles internationaux</h1>
+        <p class="lead">Tech Auto Concept combine une expérience événementielle complète et l’expertise d’un Référent Technique PSA (Technicien automobile — 25 ans d’expérience, habilitation électrique & hydrogène) pour garantir la réussite technique et logistique de vos projets automobiles partout dans le monde. Nous intervenons également pour la partie technique et assurons le transport confidentiel de vos véhicules pendant les événements.</p>
+        <div class="cta">
+          <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Nous contacter</button>
+          <a class="btn btn-ghost" href="#services">En savoir plus</a>
+        </div>
+      </div>
+      <aside class="card">
+        <h3 style="margin-top:0">Prestations principales</h3>
+        <ul>
+          <li>Événementiel automobile & assistance technique (sur place)</li>
+          <li>Transport Premium en cabine fermée</li>
+          <li>Vente & sélection de véhicules Premium</li>
+        </ul>
+        <hr style="margin:14px 0">
+        <div><strong>Référent Technique :</strong><br>Technicien PSA — 25 ans d’expérience — habilitations Électrique & Hydrogène</div>
+      </aside>
+    </section>
+
+    <main>
+      <section id="services" class="section">
+        <h2>Événementiel Automobile & Référent Technique</h2>
+        <div class="card">
+          <p>Nous intervenons sur des événements automobiles dans le monde entier, en tant que référent technique et support spécialisé. Nous assurons la logistique technique de tous types d’événements : salons internationaux, lancements constructeurs, journées presse, compétitions, track-days, shootings, tournages et opérations VIP. Chaque prestation bénéficie de la présence d’un Référent Technique PSA.</p>
+          <h3>Ce que nous apportons sur site :</h3>
+          <ul>
+            <li>Mise en place et installation des véhicules sur stand</li>
+            <li>Préparation technique, essais et mise en route</li>
+            <li>Diagnostic et réglages (y compris véhicules haute tension / prototypes)</li>
+            <li>Supervision sécurité & conformité constructeur</li>
+            <li>Gestion logistique des flux véhicules (acheminement, stockage, rotation)</li>
+          </ul>
+          <h3>Pourquoi choisir Tech Auto Concept ?</h3>
+          <ul>
+            <li>Présence d’un technicien expert (Référent PSA) pendant l’événement</li>
+            <li>Compétences rares : habilitation électrique & hydrogène</li>
+            <li>Interventions possibles en France et à l’international</li>
+            <li>Solutions sur-mesure pour constructeurs, agences, teams et clients privés</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="transport" class="section">
+        <h2>Transport Premium & Sécurisé</h2>
+        <div class="card">
+          <p>Nous assurons le transport confidentiel et sécurisé de véhicules d’exception : supercars, voitures de luxe, véhicules de compétition, prototypes et concept-cars. Le transport s’effectue en cabine fermée pour garantir discrétion et protection maximale.</p>
+          <ul>
+            <li>Chauffeur dédié & formé — accompagnement du véhicule du point A au point B</li>
+            <li>Solutions sécurité renforcées pour véhicules sensibles</li>
+            <li>Transports nationaux et internationaux</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="vente" class="section">
+        <h2>Vente de véhicules</h2>
+        <div class="card">
+          <p>Sélection de véhicules Premium, Sport et Collection, inspectés par notre Référent Technique avant mise en vente pour garantir transparence et fiabilité.</p>
+          <ul>
+            <li>Vente et achat sur mesure</li>
+            <li>Recherche personnalisée et importation</li>
+            <li>Contrôle technique complet et rapport d’expertise</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <h2>Contact & Demande de devis</h2>
+        <div class="card contact">
+          <div><strong>Adresse :</strong> 78 Rue Wolfgang Amadeus Mozart, 60230 Chambly</div>
+          <div><strong>Téléphone :</strong> 07 49 12 68 78</div>
+          <div><strong>Facebook :</strong> <a href="https://www.facebook.com/reparation.revente.autochambly/" target="_blank">tech-auto-concept</a></div>
+          <hr>
+          <form onsubmit="alert('Formulaire simulé — intégrer backend pour envoyer les demandes');return false;">
+            <label for="name">Nom</label>
+            <input id="name" name="name" required>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+            <label for="message">Message / Besoin</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <button class="btn btn-primary" style="margin-top:12px">Envoyer</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>© Tech Auto Concept — Événementiel & Référent Technique PSA — 78 Rue Mozart, 60230 Chambly</div>
+    </footer>
+  </div>
+
+  <button id="scrollTopBtn" onclick="window.scrollTo({top:0, behavior:'smooth'})">↑</button>
+
+  <script>
+    const scrollBtn = document.getElementById('scrollTopBtn');
+    window.addEventListener('scroll', () => {
+      scrollBtn.style.display = window.scrollY > 300 ? 'block' : 'none';
+    });
+  </script>
+</body>
+</html>
